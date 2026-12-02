@@ -1,21 +1,21 @@
-# 论文翻译与图解 · Paper Reading Skills
+# EasyRead · 论文翻译与图解
 
-读英文论文时，常常要在正文、图注和符号定义之间来回翻页。**paper-translate-explain** 把这些内容放在一起：读到方法图，就能看到原图、中文图注和模块间的关系；读到公式，就能复制 LaTeX 并对照符号说明。关键术语首次出现时保留英文，方便回查原文。
+读英文论文时，常常要在正文、图注和符号定义之间来回翻页。**EasyRead** 把这些内容放在一起：读到方法图，就能看到原图、中文图注和模块间的关系；读到公式，就能复制 LaTeX 并对照符号说明。关键术语首次出现时保留英文，方便回查原文。
 
-[在 Codex 安装](#在-codex-安装) · [在 ChatGPT 网页版使用](#在-chatgpt-网页版使用) · [看一个例子](#看一个例子) · [查看技能原文](skills/paper-translate-explain/SKILL.md)
+[在 Codex 安装](#在-codex-安装) · [在 ChatGPT 网页版使用](#在-chatgpt-网页版使用) · [看一个例子](#看一个例子) · [查看技能原文](skills/easyread/SKILL.md)
 
 ## 在 Codex 安装
 
 **第一步**　把下面这句话复制到 Codex。
 
 ```text
-请用 $skill-installer 安装 https://github.com/MaJ1nze/paper-reading-skills/tree/main/skills/paper-translate-explain
+请用 $skill-installer 安装 https://github.com/MaJ1nze/paper-reading-skills/tree/main/skills/easyread
 ```
 
 **第二步**　安装后，添加论文 PDF，再发一条消息。第一次可以选一幅图，先看看精读效果。
 
 ```text
-用 $paper-translate-explain 翻译图 1 附近的段落。把图放回对应位置，
+用 $easyread 翻译图 1 附近的段落。把图放回对应位置，
 翻译完整图注，按面板解释箭头和模块。如果附近有公式，给出可复制的 LaTeX。
 ```
 
@@ -23,7 +23,7 @@
 
 ## 在 ChatGPT 网页版使用
 
-如果侧栏有 **Plugins → Skills**，选择 **Add → Create with editor**，名称填 `paper-translate-explain`。打开[技能原文](skills/paper-translate-explain/SKILL.md)，把顶部的 `description` 填入描述栏，把标题“论文翻译与图式精读”起的正文填入指令栏，保存后上传 PDF 并点名使用该技能。
+如果侧栏有 **Plugins → Skills**，选择 **Add → Create with editor**，名称填 `easyread`。打开[技能原文](skills/easyread/SKILL.md)，把顶部的 `description` 填入描述栏，把标题“EasyRead：论文翻译与图式精读”起的正文填入指令栏，保存后上传 PDF 并点名使用该技能。
 
 Skills 的可用性取决于账号和工作区设置。如果没有这个入口，可把 `SKILL.md` 和论文一同上传，在聊天中说「按所附技能文件精读这篇论文」。这种用法只对当前聊天生效。[ChatGPT 官方技能说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
